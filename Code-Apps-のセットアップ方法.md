@@ -50,6 +50,7 @@ Microsoft が提供している、[FluentSample](https://github.com/microsoft/Po
 6. LocalHost のリンクが表示されるため、ctrl + クリックしてアクセスする
 <img width="432" height="183" alt="image" src="https://github.com/user-attachments/assets/e6985d5b-438d-4b31-8b23-bd0c7b841a2d" />
 
+7. ctrl + c でコマンド実行を中断する
 
 # Power Apps へのデプロイ
 1. 以下のコマンドを走らせ、設定した環境にアプリが追加されることを確認する

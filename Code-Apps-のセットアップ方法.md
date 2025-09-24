@@ -34,6 +34,7 @@ Microsoft が提供している、[FluentSample](https://github.com/microsoft/Po
 
 # ローカルでのデプロイ
 1. 以下のコマンドを走らせ、認証プロファイルを作成する
+> pac auth create
 * 左のアイコンで Power Platform を選択し、"認証プロファイル" の + ボタンをクリックしてログインし、追加することも可能。
 <img width="425" height="297" alt="image" src="https://github.com/user-attachments/assets/1f050510-bebc-4928-b512-a3654f921e9c" />
 

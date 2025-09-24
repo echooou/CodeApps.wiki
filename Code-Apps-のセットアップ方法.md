@@ -23,7 +23,8 @@ Microsoft が提供している、[FluentSample](https://github.com/microsoft/Po
 4. GitHub の [PowerAppsCodeApps](https://github.com/microsoft/PowerAppsCodeApps/tree/main) リポジトリをクローンする
 > git clone https://github.com/microsoft/PowerAppsCodeApps.git
 
-5. ..\PowerAppsCodeApps\samples\FluentSample ディレクトリに移動する
+5. .\PowerAppsCodeApps\samples\FluentSample ディレクトリに移動する
+> cd .\PowerAppsCodeApps\samples\FluentSample
 
 6. 以下のコマンドを入力する。node js がインストールされていない旨のエラーが出た場合は、公式サイトからダウンロード、インストールを行う
 > npm install

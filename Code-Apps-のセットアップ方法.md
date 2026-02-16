@@ -60,3 +60,5 @@ Microsoft が提供している、[FluentSample](https://github.com/microsoft/Po
 
 カスタムアプリ例
 https://github.com/[echooou/taskmgmtapp_vol2](https://github.com/echooou/taskmgmtapp_vol2)
+以下開発標準を用いて GitHub copilot を使用するとより簡単
+https://github.com/geekfujiwara/CodeAppsDevelopmentStandard

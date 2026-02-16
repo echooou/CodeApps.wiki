@@ -58,6 +58,7 @@ Microsoft が提供している、[FluentSample](https://github.com/microsoft/Po
 1. 以下のコマンドを走らせ、設定した環境にアプリが追加されることを確認する
 > pac code push
 
+# メモ
 カスタムアプリ例
 https://github.com/[echooou/taskmgmtapp_vol2](https://github.com/echooou/taskmgmtapp_vol2)
 以下開発標準を用いて GitHub copilot を使用するとより簡単

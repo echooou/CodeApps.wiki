@@ -57,3 +57,6 @@ Microsoft が提供している、[FluentSample](https://github.com/microsoft/Po
 # Power Apps へのデプロイ
 1. 以下のコマンドを走らせ、設定した環境にアプリが追加されることを確認する
 > pac code push
+
+カスタムアプリ例
+https://github.com/[echooou/taskmgmtapp_vol2](https://github.com/echooou/taskmgmtapp_vol2)
